@@ -1,17 +1,11 @@
 {
   "source": "graphql",
   "calendar": {
-    "totalContributions": 484,
+    "totalContributions": 494,
     "weeks": [
       {
-        "firstDay": "2025-12-25",
+        "firstDay": "2025-12-26",
         "contributionDays": [
-          {
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "date": "2025-12-25",
-            "weekday": 4
-          },
           {
             "contributionCount": 0,
             "contributionLevel": "NONE",
@@ -2410,14 +2404,14 @@
             "weekday": 4
           },
           {
-            "contributionCount": 1,
+            "contributionCount": 4,
             "contributionLevel": "FIRST_QUARTILE",
             "date": "2026-12-18",
             "weekday": 5
           },
           {
-            "contributionCount": 1,
-            "contributionLevel": "FIRST_QUARTILE",
+            "contributionCount": 6,
+            "contributionLevel": "SECOND_QUARTILE",
             "date": "2026-12-19",
             "weekday": 6
           }
@@ -2427,7 +2421,7 @@
         "firstDay": "2026-12-20",
         "contributionDays": [
           {
-            "contributionCount": 1,
+            "contributionCount": 2,
             "contributionLevel": "FIRST_QUARTILE",
             "date": "2026-12-20",
             "weekday": 0
@@ -2451,10 +2445,16 @@
             "weekday": 3
           },
           {
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
+            "contributionCount": 1,
+            "contributionLevel": "FIRST_QUARTILE",
             "date": "2026-12-24",
             "weekday": 4
+          },
+          {
+            "contributionCount": 0,
+            "contributionLevel": "NONE",
+            "date": "2026-12-25",
+            "weekday": 5
           }
         ]
       }
